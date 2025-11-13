@@ -1,0 +1,40 @@
+Connecting to Testnet...
+issue-a-token.js:18 Requesting addresses from the Testnet faucet...
+issue-a-token.js:27 Got hot address raU92GAtWNeXSxHcgqdBCNG4JY5TmQUySU and cold address rsbKzT6rovowZPRoz3YCQLaeYTEL2pPriF.
+issue-a-token.js:28 Got customer_one address raU92GAtWNeXSxHcgqdBCNG4JY5TmQUySU and customer_two address rsbKzT6rovowZPRoz3YCQLaeYTEL2pPriF.
+issue-a-token.js:46 Sending cold address AccountSet transaction...
+issue-a-token.js:49 Transaction succeeded: https://testnet.xrpl.org/transactions/E79F16D72B7FDFF93385896CA4123D2C97BA9825035D37314B2DE1A74BD4D0F9
+issue-a-token.js:70 Sending hot address AccountSet transaction...
+issue-a-token.js:73 Transaction succeeded: https://testnet.xrpl.org/transactions/515E8DAECFCA22F3834A993599F4DC6E49F8F879EFFA21DDCEC9591939C063E3
+issue-a-token.js:93 Creating trust line from hot address to issuer...
+issue-a-token.js:96 Transaction succeeded: https://testnet.xrpl.org/transactions/1DACFA13E2BEA7CAC4405669A3856E8B7DEE9F2736C03633C3AE32859B2474C6
+issue-a-token.js:114 Creating trust line from customer_one address to issuer...
+issue-a-token.js:117 Transaction succeeded: https://testnet.xrpl.org/transactions/A54EAEAC4D222DCD4286774D530C6AC5D35F05CEB0138D077D8AF105AB481EA7
+issue-a-token.js:135 Creating trust line from customer_two address to issuer...
+issue-a-token.js:138 Transaction succeeded: https://testnet.xrpl.org/transactions/55F05E9DC5B815F45C7C66A83BBFC39786768F0B4452900A16A13322868892D7
+issue-a-token.js:164 Cold to hot - Sending 3800 DLP to raU92GAtWNeXSxHcgqdBCNG4JY5TmQUySU...
+issue-a-token.js:167 Transaction succeeded: https://testnet.xrpl.org/transactions/A1A1A7766B0F5E5C2EEBB7F4B39FBC317EAD0508618A880FA17CA2CA3405D498
+issue-a-token.js:190 Hot to customer_one - Sending 100 DLP to rnNLBRt172XiiAmJAML2iEguRARGt4gXnU...
+issue-a-token.js:193 Transaction succeeded: https://testnet.xrpl.org/transactions/078EB16FC03B000E514D6547CE26F02A8478DF5BAD1125598479B6F1D6BB7A64
+issue-a-token.js:216 Customer_one to customer_two - Sending 12 DLP to rnfuFQHfsvXYe55tMBZQXVcrfSWjv4CjuG...
+issue-a-token.js:219 Transaction succeeded: https://testnet.xrpl.org/transactions/3B5A016C014A8CA95A113BB32970A2554039C118D1E0F51B96B1AE6B6365D4F0
+issue-a-token.js:227 Getting hot address balances...
+issue-a-token.js:233 {account: 'raU92GAtWNeXSxHcgqdBCNG4JY5TmQUySU', ledger_hash: 'AF8FD2A5211E259E2A456BA04A86413AEA7DE1307DD7A23967E16DCEAEE12B79', ledger_index: 12150922, lines: Array(1), validated: true}
+issue-a-token.js:235 Getting cold address balances...
+issue-a-token.js:242 {
+  "account": "rsbKzT6rovowZPRoz3YCQLaeYTEL2pPriF",
+  "balances": {
+    "raU92GAtWNeXSxHcgqdBCNG4JY5TmQUySU": [
+      {
+        "currency": "DLP",
+        "value": "3700"
+      }
+    ]
+  },
+  "ledger_hash": "AF8FD2A5211E259E2A456BA04A86413AEA7DE1307DD7A23967E16DCEAEE12B79",
+  "ledger_index": 12150922,
+  "obligations": {
+    "DLP": "100"
+  },
+  "validated": true
+}
